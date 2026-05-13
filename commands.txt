@@ -1,0 +1,9 @@
+#Instalación de typescript
+npm install -g typescript
+#Creación del proyecto typescript
+mkdir project
+cd project
+npm init -y
+tsc --init  -> crea el archivo de tsconfig
+code . -> abrir vscode
+npm install express 
